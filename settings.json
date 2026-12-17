@@ -1,0 +1,5 @@
+{
+  "base_url": "https://api.groq.com/openai/v1",
+  "api_key": "<API_KEY_GOES_HERE>",
+  "model": "openai/gpt-oss-20b"
+}
